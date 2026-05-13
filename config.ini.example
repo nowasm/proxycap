@@ -1,0 +1,21 @@
+; proxycap configuration — copy this file to config.ini and edit credentials.
+;
+; Search order at runtime:
+;   1) --config <path>
+;   2) %APPDATA%\proxycap\config.ini
+;   3) <exe dir>\config.ini
+;
+; CLI flags (--proxy, --auth, --dns-upstream, --no-dns) override values here.
+; IMPORTANT: write this file with CRLF line endings — Win32 GetPrivateProfileString
+; can mis-parse LF-only files (we hit a "10808 → 1080" truncation in testing).
+
+[default]
+proxy = 1.2.3.4:1080
+auth = username:password
+dns_upstream = 8.8.8.8:53
+
+; You can define more profiles and select with --profile NAME
+;[work]
+;proxy = 10.0.0.5:1080
+;auth = alice:secret
+;dns_upstream = 1.1.1.1:53

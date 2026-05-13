@@ -1,0 +1,23 @@
+build/
+out/
+.vs/
+.vscode/
+*.user
+*.sln
+*.vcxproj*
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+third_party/windivert/
+
+# Local config (contains credentials); see config.ini.example for the template
+config.ini
+
+# Test outputs / runtime logs
+proxycap*.log
+result.txt
+ip_via_proxy.txt
+curl_body.txt
+
+# Ad-hoc debug / test scripts (Phase 1 bring-up — kept locally, not shipped)
+test_*.ps1
